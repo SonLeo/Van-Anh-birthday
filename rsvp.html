@@ -7,7 +7,7 @@
 	<meta charset="utf-8">
 	<meta name="author" content="Biihappy">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-	<title>Aurora's Birthday</title>
+	<title>Vân Anh's Birthday</title>
 	<link rel="shortcut icon" type="image/x-icon" href="../assets/images/icons/birthday.ico">
 	<linkv href="https://fonts.googleapis.com/css2?family=Coiny&amp;family=Jura:wght@300&amp;family=MonteCarlo&amp;family=Tourney:wght@100&amp;display=swap" rel="stylesheet">
 	<link href="./assets/css/bootstrap/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
@@ -76,7 +76,7 @@
 			<h2 class="text-center mt-3 mb-0 fs-3 text-uppercase" style="font-family: 'Coiny', cursive;">Xác nhận tham dự</h2>
 			<p class="text-center mb-0" style="font-family: 'Jura', sans-serif;font-size: 22px;">Tiệc sinh nhật của</p>
 			<div class="d-flex flex-wrap align-items-center justify-content-center">
-				<h1 class="mb-0 fs-4">Aurora <img height="50" src="./assets/images/icons/heart.gif"></h1>
+				<h1 class="mb-0 fs-4">Vân Anh <img height="50" src="./assets/images/icons/heart.gif"></h1>
 			</div>
 		</div>
 	</div>
@@ -147,12 +147,12 @@
 					<div class="form-check d-inline-block me-4 mb-2">
 						<input id="61990349db8f76231c132064" class="form-check-input" type="checkbox"
 							value="61990349db8f76231c132064" name="event_ids[]">
-						<label for="61990349db8f76231c132064" class="form-check-label">Aurora's Birthday Party</label>
+						<label for="61990349db8f76231c132064" class="form-check-label">Vân Anh's Birthday Party</label>
 					</div>
 				</div>
 				<div id="event-61990349db8f76231c132064"
 					class="event-question mb-3 border p-3 pb-1 rounded bg-gray-300 d-none">
-					<p class="fw-bold text-gray-700">Xác nhận sự kiện: Aurora's Birthday Party</p>
+					<p class="fw-bold text-gray-700">Xác nhận sự kiện: Vân Anh's Birthday Party</p>
 					<div class="mb-3">
 						<!--<label class="form-label">Có tham dự không:</label>-->
 						<select class="form-select py-3 text-secondary border-white" name="attendance_status[]"
@@ -262,7 +262,7 @@
 										guestSubInfoArr.push(element.email);
 									}
 									if (events[element.event_id] !== undefined) {
-										guestSubInfoArr.push("Sự kiện: Aurora's Birthday Party");
+										guestSubInfoArr.push("Sự kiện: Vân Anh's Birthday Party");
 									}
 
 									if (guestSubInfoArr.length > 0) {
@@ -466,7 +466,7 @@
 		$(document).on('submit', '#confirmation-form', function (event) {
 			event.preventDefault();
 			var guestID = $(this).find('input[name="guestID"]:checked').val();
-			window.location.href = '/Aurora-birthday/invitation/index.html';
+			window.location.href = '/Van-Anh-birthday/invitation/index.html';
 			return false;
 		});
 
